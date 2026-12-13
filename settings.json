@@ -1,0 +1,52 @@
+{
+    "claudeCode.newLook": true,
+    "claudeCode.hideOnboarding": true,
+
+    // ===== Tema Gengar: para desfazer, apague daqui até o fim do bloco =====
+    "workbench.colorTheme": "Tokyo Night",
+    "workbench.iconTheme": "material-icon-theme",
+    "vscode-pokemon.defaultPokemon": [{ "type": "gengar" }],
+    "workbench.colorCustomizations": {
+        "[Tokyo Night]": {
+            "editor.background": "#16121f",
+            "editorGutter.background": "#16121f",
+            "editor.lineHighlightBackground": "#211a30",
+            "editor.selectionBackground": "#4a3570",
+            "editorCursor.foreground": "#e0567a",
+            "editorLineNumber.foreground": "#6b5a8e",
+            "editorLineNumber.activeForeground": "#e0567a",
+            "sideBar.background": "#1d1729",
+            "sideBar.foreground": "#b8a9d6",
+            "sideBarSectionHeader.background": "#1d1729",
+            "sideBarTitle.foreground": "#c9b6f2",
+            "list.activeSelectionBackground": "#4a3570",
+            "list.activeSelectionForeground": "#ffffff",
+            "list.inactiveSelectionBackground": "#33264d",
+            "list.hoverBackground": "#2a2040",
+            "activityBar.background": "#1d1729",
+            "activityBar.foreground": "#c9b6f2",
+            "activityBar.activeBorder": "#e0567a",
+            "activityBarBadge.background": "#e0567a",
+            "activityBarBadge.foreground": "#16121f",
+            "titleBar.activeBackground": "#1d1729",
+            "titleBar.activeForeground": "#c9b6f2",
+            "titleBar.inactiveBackground": "#1d1729",
+            "editorGroupHeader.tabsBackground": "#1d1729",
+            "tab.activeBackground": "#16121f",
+            "tab.activeForeground": "#ffffff",
+            "tab.activeBorderTop": "#e0567a",
+            "tab.inactiveBackground": "#1d1729",
+            "tab.inactiveForeground": "#9d8cc0",
+            "statusBar.background": "#5b3f8c",
+            "statusBar.foreground": "#ffffff",
+            "statusBar.noFolderBackground": "#5b3f8c",
+            "panel.background": "#16121f",
+            "panelTitle.activeBorder": "#e0567a",
+            "terminal.background": "#16121f",
+            "button.background": "#5b3f8c",
+            "button.foreground": "#ffffff",
+            "button.hoverBackground": "#6f4fa8",
+            "focusBorder": "#7a5bb5"
+        }
+    }
+}
